@@ -8,3 +8,4 @@ Organizations Using Requests
 ----------------------------
 
 * Twitter, Inc
+* The Library of Congress
