@@ -12,7 +12,9 @@ Automatic Sleep-Retries (used for throttling)
             if timeout and timeout < 1025:
                 if resp.status_code == 403 and "too_many" in resp.content:
                     time.sleep(timeout)
-                    return requests.get(resp.url, proxies = resp.request.proxies, hooks = {'response': make_throttle_hook(timeout = timeout * 3)})
+                    proxies = resp.request.proxies
+                    hooks = {'response': make_throttle_hook(timeout = timeout * 3)}
+                    return requests.get(resp.url, proxies = proxies, hooks = hooks)
             return resp
         return myhook
     
