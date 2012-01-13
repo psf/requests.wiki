@@ -15,3 +15,7 @@ Organizations Using Requests
 * The Library of Congress
 * Work For Pie
 * Readability
+
+Addons/Plugins
+----------------------------
+* [Authentication module for Amazon S3](https://github.com/paultax/python-requests-aws) 
