@@ -15,6 +15,7 @@ Organizations Using Requests
 * The Library of Congress
 * Work For Pie
 * Readability
+* G Adventures
 
 Addons/Plugins
 ----------------------------
