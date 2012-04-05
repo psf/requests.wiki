@@ -19,4 +19,4 @@ Organizations Using Requests
 
 Addons/Plugins
 ----------------------------
-* [Authentication module for Amazon S3](https://github.com/paultax/python-requests-aws) 
+* [Authentication module for Amazon S3](https://github.com/tax/python-requests-aws) 
