@@ -8,17 +8,19 @@ def make_throttle_hook(timeout=2):
        re-requesting the content. The timeout length grows for each re-request
        until it exceeds a threshold, at which point simply return the response object.
     """
- 
+
+    import time 
     def myhook(resp):
         if timeout < 1025:
             if (resp.status_code == 403) and ("too_many" in resp.content):
                 time.sleep(timeout)
                 proxies = resp.request.proxies
-                hooks = {'response': make_throttle_hook(timeout = timeout*3)}
-                return requests.get(resp.url, proxies=proxies, hooks=hooks)
+                cookies = resp.request.cookies
+                hooks = {'response': make_throttle_hook(timeout=timeout*3)}
+                return requests.get(resp.url, proxies=proxies, cookies=cookies hooks=hooks)
         return resp
     return myhook
 
-resp = requests.get(url, hooks = {'response': make_throttle_hook(5)})
+resp = requests.get(url, hooks={'response': make_throttle_hook(5)})
 ```
     
