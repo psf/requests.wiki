@@ -16,8 +16,9 @@ def make_throttle_hook(timeout=2):
                 time.sleep(timeout)
                 proxies = resp.request.proxies
                 cookies = resp.request.cookies
+                auth = resp.request.auth
                 hooks = {'response': make_throttle_hook(timeout=timeout*3)}
-                return requests.get(resp.url, proxies=proxies, cookies=cookies, hooks=hooks)
+                return requests.get(resp.url, proxies=proxies, cookies=cookies, auth=auth, hooks=hooks)
         return resp
     return myhook
 
