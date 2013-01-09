@@ -20,3 +20,4 @@ Organizations Using Requests
 Addons/Plugins
 ----------------------------
 * [Authentication module for Amazon S3](https://github.com/tax/python-requests-aws) 
+* [NTLM Authentication module](https://github.com/requests/requests-ntlm)
