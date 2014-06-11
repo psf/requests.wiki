@@ -13,6 +13,15 @@ Organizations Using Requests
 
 * Twitter, Inc
 * The Library of Congress
+* Her Majesty's Government
+* Google
+* Twilio
+* Runscope
+* Mozilla
+* Heroku
+* Paypal
+* NPR 
+* Obama for America
 * Work For Pie
 * Readability
 * G Adventures
