@@ -32,6 +32,7 @@ Organizations Using Requests
 * Triib.com
 * Twilio
 * Twitter, Inc
+* Wave
 * Work For Pie
 
 Addons/Plugins
