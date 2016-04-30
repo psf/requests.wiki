@@ -12,23 +12,24 @@ Organizations Using Requests
 ----------------------------
 
 * Amazon Web Services (AWS)
-* Twitter, Inc
-* The Library of Congress
-* Her Majesty's Government
-* Google
-* Twilio
-* Runscope
-* Mozilla
-* Heroku
-* Paypal
-* RideLink
-* NPR 
-* Obama for America
-* Work For Pie
-* Readability
 * G Adventures
+* Google
+* Hackerearth
+* Heroku
+* Her Majesty's Government
+* Mozilla
+* NPR
+* Obama for America
+* Paypal
+* Readability
+* RideLink
+* Runscope
+* The Library of Congress
 * Thumbtack
 * Triib.com
+* Twilio
+* Twitter, Inc
+* Work For Pie
 
 Addons/Plugins
 ----------------------------
