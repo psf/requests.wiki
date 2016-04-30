@@ -25,6 +25,7 @@ Organizations Using Requests
 * Work For Pie
 * Readability
 * G Adventures
+* Thumbtack
 
 Addons/Plugins
 ----------------------------
