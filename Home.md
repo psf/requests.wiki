@@ -11,6 +11,7 @@ Welcome to the Requests wiki! This space is for community and usage information 
 Organizations Using Requests
 ----------------------------
 
+* Amazon Web Services (AWS)
 * Twitter, Inc
 * The Library of Congress
 * Her Majesty's Government
