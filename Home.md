@@ -21,6 +21,7 @@ Organizations Using Requests
 * Mozilla
 * Heroku
 * Paypal
+* RideLink
 * NPR 
 * Obama for America
 * Work For Pie
