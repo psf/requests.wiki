@@ -18,6 +18,7 @@ Organizations Using Requests
 * Heroku
 * Her Majesty's Government
 * Hipmunk
+* Mapbox
 * Mozilla
 * NPR
 * Obama for America
