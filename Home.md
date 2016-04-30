@@ -27,6 +27,7 @@ Organizations Using Requests
 * Readability
 * G Adventures
 * Thumbtack
+* Triib.com
 
 Addons/Plugins
 ----------------------------
