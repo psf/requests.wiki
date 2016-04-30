@@ -14,7 +14,7 @@ Organizations Using Requests
 * Amazon Web Services (AWS)
 * G Adventures
 * Google
-* Hackerearth
+* HackerEarth
 * Heroku
 * Her Majesty's Government
 * Hipmunk
