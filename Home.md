@@ -21,6 +21,7 @@ Organizations Using Requests
 * Leapfrog Online
 * Mapbox
 * Mozilla
+* Nokia
 * NPR
 * Obama for America
 * Paypal
